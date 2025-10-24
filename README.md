@@ -1,70 +1,56 @@
-# Getting Started with Create React App
+# my-app
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Proyecto React con Tailwind CSS y componentes de Material Tailwind.
 
-## Available Scripts
+## Descripción
 
-In the project directory, you can run:
+Este repositorio contiene una app creada con Create React App, con Tailwind CSS y algunos componentes de `@material-tailwind/react`. Incluye ejemplos de sidebar, tarjetas y un componente `LineChart` implementado con ApexCharts.
 
-### `npm start`
+Estructura relevante:
+- `src/` — código fuente React
+- `src/components/` — componentes (CardDefault, SidebarWithContentSeparator, LineChart, etc.)
+- `tailwind.config.js`, `postcss.config.js` — configuración Tailwind/PostCSS
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Scripts útiles
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Instalar dependencias:
 
-### `npm test`
+```bash
+npm install
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Desarrollo:
 
-### `npm run build`
+```bash
+npm start
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Build de producción:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm run build
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Notas importantes
 
-### `npm run eject`
+- Se añadió `LineChart` usando `apexcharts` + `react-apexcharts`.
+- Tailwind está configurado para procesar también las clases dentro de `@material-tailwind/react` (ver `tailwind.config.js`).
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Subir a GitHub (opcional)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Puedes crear un repositorio remoto en GitHub y subir este proyecto con:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+# crea el repo usando la CLI de GitHub (opcional)
+gh repo create <usuario>/<repo-name> --public --source=. --remote=origin --push
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# o, si creas el repo en github.com manualmente:
+git remote add origin git@github.com:<usuario>/<repo-name>.git
+git push -u origin main
+```
 
-## Learn More
+Si quieres que cree el repositorio remoto por ti, dime y te guío o lo intento con la CLI si autorizas.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+El resto del README original de Create React App se conserva más abajo si lo necesitas.

@@ -1,25 +1,45 @@
-import logo from './logo.svg';
 import './App.css';
+import { SidebarWithContentSeparator } from './components/SidebarWithContentSeparator';
+import { CardDefault } from './components/CardDefault';
+import { LineChart } from './components/LineChart';
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="flex">
+      <div className="w-fit flex gap-4 ">
+        <SidebarWithContentSeparator />
+      </div>
+      <div className="w-screen h-dvh flex justify-center-safe p-7 overflow-y-auto">
+        <div className="grid grid-cols-3 gap-x-4 gap-y-4 ">
+          <div className="border-2 border-purple-500 inline-block">
+            <LineChart />
+          </div>
+          <div className="border-2 border-purple-500 inline-block">
+            <LineChart />
+          </div>
+          <div className="border-2 border-purple-500 inline-block">
+            
+          </div>
+          <div className="border-2 border-purple-500 inline-block">
+
+          </div>
+          <div className="border-2 border-purple-500 inline-block">
+
+          </div>
+          <div className="border-2 border-purple-500 inline-block">
+
+          </div>
+          <div className="border-2 border-purple-500 inline-block">
+
+          </div>
+          <div className="border-2 border-purple-500 inline-block">
+
+          </div>
+          <div className="border-2 border-purple-500 inline-block">
+
+          </div>
+        </div>
+      </div>
     </div>
   );
 }
-
-export default App;
